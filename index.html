@@ -30,7 +30,7 @@
 
     <h2>Summary</h2>
     <ul>
-        <li>The App shows <strong>no ads</strong> and contains <strong>no analytics or tracking</strong>.</li>
+        <li>The App shows <strong>no ads</strong>, does not use your data for advertising, and the Developer runs no analytics of its own. Google's ML Kit library sends Google basic diagnostic data (see below).</li>
         <li>You do not need an account, and the Developer does not run its own servers or keep your data.</li>
         <li>To translate and speak text, the App sends that text to Google's services. Your translation history stays on your phone.</li>
     </ul>
@@ -42,7 +42,9 @@
         <tr><td>Translated text you choose to hear</td><td>Google Cloud Text-to-Speech API</td><td>To read it aloud</td></tr>
         <tr><td>Your voice, while the microphone button is on</td><td>Your phone's speech recognition service (usually Google)</td><td>To turn speech into text</td></tr>
         <tr><td>Purchase details, if you subscribe</td><td>Google Play Billing</td><td>To process the subscription</td></tr>
+        <tr><td>Diagnostic data: device model and OS version, app version, performance and error codes, and a per-installation identifier (not your text, voice or photos)</td><td>Google, via the ML Kit library used for offline translation and photo text</td><td>So Google can monitor and improve ML Kit (diagnostics and usage analytics)</td></tr>
     </table>
+    <p>Details of ML Kit's diagnostic data are in <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google's ML Kit data disclosure</a>.</p>
     <p>Photos are read <strong>on your phone</strong> with Google ML Kit; the photo itself is not uploaded. Offline language packs also run on your phone. Google processes this data under its own terms: the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and the <a href="https://cloud.google.com/terms/cloud-privacy-notice">Google Cloud Privacy Notice</a>. Google may process it outside your country.</p>
     <p>The Developer does not sell or share your data with anyone else and does not use it for advertising.</p>
 

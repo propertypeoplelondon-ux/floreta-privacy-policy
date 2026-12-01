@@ -24,7 +24,7 @@
 </head>
 <body>
     <h1>Floreta - Privacy Policy</h1>
-    <p class="date">Last updated: 15 November 2026</p>
+    <p class="date">Last updated: 1 December 2026</p>
 
     <p>Floreta (package name <code>com.floreta.garden</code>) is a language-learning app that
     helps you grow a "memory garden" of words through spaced repetition, listening, speaking and
@@ -46,13 +46,17 @@
         and is not stored by us or linked to you.</li>
         <li>Practice videos stream from a video delivery service, which sees your device's IP
         address, as any website does.</li>
+        <li><strong>Floreta AI</strong> (optional, adults only): in an AI conversation, the text of
+        your answers is sent through Floreta's server to Google's Gemini service, which writes the
+        replies and feedback. Floreta does not store your conversations.</li>
     </ul>
 
     <h2>Information stored on your device</h2>
     <p>To work as a learning app, Floreta keeps the following in its private app storage on your
     phone: your chosen languages and level, the words you have planted, review history and
     scheduling data, streaks, study time, the practice videos you have watched, settings, and
-    daily usage counters for the free image-translation limit. This data never leaves the device
+    daily usage counters for the free image-translation limit, and whether you have answered the
+    Floreta AI age question and seen its notice. This data never leaves the device
     except through Android's standard app backup, which you control in your phone's settings. Uninstalling the app deletes it.</p>
 
     <h2>Information processed to provide features</h2>
@@ -100,6 +104,32 @@
             <a href="https://bunny.net/privacy">privacy policy</a>.</td>
         </tr>
         <tr>
+            <td>Floreta AI conversations (adults only)</td>
+            <td>The text of your answers in a scene (what you type, or what your phone's speech
+            recogniser heard), the conversation so far in that scene, the scene, your course
+            language and level, and up to 60 words you have studied, so that replies can reuse
+            them. Your device's IP address and the app version reach our server with each
+            request.</td>
+            <td>Sent over an encrypted connection to Floreta's server (a Cloudflare Worker at
+            ai.floreta.co), which passes the conversation to Google's Gemini API (a paid service)
+            and returns the reply. Replies are read aloud by your phone's text-to-speech.</td>
+            <td>Not by Floreta. The conversation is held only while the reply is made; our logs
+            record only the scene, language, turn number, model, timing and response size. To
+            prevent misuse, Cloudflare counts requests per IP address for one minute, and our server
+            keeps a daily count under a one-way scrambled (hashed) form of your IP address, deleted
+            within two days. Google does not use paid-service content to improve its products and
+            keeps it for a limited time to detect misuse
+            (<a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a>).</td>
+        </tr>
+        <tr>
+            <td>Reporting a Floreta AI reply</td>
+            <td>If you tap the flag on a reply: that reply, your line before it, the scene, the
+            language, the reason you choose, any comment you write and the app version</td>
+            <td>Floreta's server (Cloudflare)</td>
+            <td>Yes, for up to 180 days, so we can fix problems with Floreta AI. Reports carry no
+            name, account or device identifier.</td>
+        </tr>
+        <tr>
             <td>ML Kit diagnostics</td>
             <td>When the app uses Google ML Kit for translation or for reading text in a photo, ML
             Kit sends Google device and app information, a per-installation identifier,
@@ -115,16 +145,22 @@
     <a href="https://cloud.google.com/terms/cloud-privacy-notice">Google Cloud Privacy Notice</a>.
     Floreta sends only the content needed for the request; it does not send your name, email,
     contacts, location or any advertising identifier, because it does not have them.</p>
+    <p>Floreta AI conversations are processed by Google under the
+    <a href="https://ai.google.dev/gemini-api/terms">Gemini API Additional Terms</a>, and
+    Floreta's server is hosted by Cloudflare under its
+    <a href="https://www.cloudflare.com/privacypolicy/">privacy policy</a>. Their servers may be
+    outside your country.</p>
 
     <h2>Permissions</h2>
     <ul>
-        <li><strong>Microphone</strong> - speaking exercises and voice input in the translator.
-        Used only while you press the microphone button.</li>
+        <li><strong>Microphone</strong> - speaking exercises, voice input in the translator and
+        spoken answers in Floreta AI. Used only while the app is listening after you press the
+        microphone button.</li>
         <li><strong>Camera</strong> - taking a photo for image translation. Optional; you can also
         pick an existing picture.</li>
         <li><strong>Notifications</strong> - optional study reminders at a time you choose.</li>
-        <li><strong>Internet</strong> - online translation, cloud voices, dictionary lookup and
-        practice videos.</li>
+        <li><strong>Internet</strong> - online translation, cloud voices, dictionary lookup,
+        practice videos and Floreta AI conversations.</li>
     </ul>
     <p>You can withdraw any permission at any time in Android settings; the related feature stops
     working and everything else continues.</p>
@@ -132,10 +168,14 @@
     <h2>Children</h2>
     <p>Floreta is not directed at children under 13 and does not knowingly collect personal
     information from anyone.</p>
+    <p>Floreta AI is available only to people aged 18 or over, as Google's Gemini terms require.
+    The app asks once, and answering "Under 18" hides Floreta AI.</p>
 
     <h2>Your choices and data deletion</h2>
     <p>Because all of your data lives on your device, you delete it by clearing the app's storage
-    or uninstalling Floreta. There is no server-side copy for us to delete. If you believe we hold
+    or uninstalling Floreta. There is no server-side copy for us to delete. Floreta AI conversations
+    are not kept; reports you send about AI replies are kept for up to 180 days and cannot be linked
+    to you, and the daily usage counts are deleted within two days. If you believe we hold
     information about you, contact us and we will help.</p>
 
     <h2>Changes</h2>
